@@ -1,0 +1,5 @@
+export const HOME = "/"
+export const ABOUT = "/about"
+export const CATALOGUE ="/catalogue"
+export const CONTACT ="/Contact"
+export const KNOWMORE ="/Knowmore"
